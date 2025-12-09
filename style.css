@@ -1,0 +1,145 @@
+/* Global Styles */
+body {
+  font-family: 'Arial', sans-serif;
+  background-color: #f0f8ff;
+  text-align: center;
+  margin: 0;
+  padding: 0;
+  overflow: hidden;
+  background-image: url('assets/christmas-background.jpg'); /* Christmas background */
+  background-size: cover;
+  background-position: center;
+}
+
+/* Snowflake Animation */
+.snowflakes {
+  position: absolute;
+  top: 0;
+  left: 0;
+  pointer-events: none;
+  z-index: 9999;
+}
+
+.snowflake {
+  position: absolute;
+  top: -10px;
+  font-size: 30px;
+  animation: snow 10s linear infinite;
+  opacity: 0.8;
+}
+
+@keyframes snow {
+  0% {
+    transform: translateX(0) translateY(-10px);
+    opacity: 0.8;
+  }
+  100% {
+    transform: translateX(100px) translateY(100vh);
+    opacity: 0;
+  }
+}
+
+/* Container for content */
+.container {
+  padding: 30px;
+  margin-top: 100px;
+  background-color: rgba(255, 255, 255, 0.8);
+  border-radius: 20px;
+  box-shadow: 0 0 30px rgba(0, 0, 0, 0.3);
+  max-width: 800px;
+  margin-left: auto;
+  margin-right: auto;
+  overflow: auto; /* Ensure scrolling is enabled */
+}
+
+/* Headline */
+h1 {
+  font-size: 3.5rem;
+  color: #d62828;
+  font-family: 'Pacifico', cursive;
+  text-shadow: 2px 2px 5px rgba(0, 0, 0, 0.3);
+}
+
+/* Button Style */
+button {
+  background-color: #ff6347; /* Tomato color for Christmas */
+  color: white;
+  border: none;
+  padding: 20px 40px;
+  font-size: 1.2rem;
+  cursor: pointer;
+  border-radius: 20px;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+  transition: background-color 0.3s ease, transform 0.3s ease;
+  margin-top: 20px;
+}
+
+button:hover {
+  background-color: #ff4500; /* Lighter red on hover */
+  transform: scale(1.1);
+}
+
+/* Result Section */
+#result {
+  margin-top: 30px;
+  font-size: 1.5rem;
+  color: #003049;
+  text-align: center;
+}
+
+.hidden {
+  display: none;
+}
+
+.category {
+  font-weight: bold;
+  color: #003049;
+  font-size: 1.5rem;
+  margin-bottom: 20px;
+}
+
+.description {
+  font-size: 1.1rem;
+  color: #003049;
+  margin-bottom: 20px;
+  font-style: italic;
+}
+
+/* Category Image Styles */
+.category-image {
+  display: block; /* Ensures images do not appear inline */
+  margin: 20px auto; /* Centers images and adds spacing */
+  width: 400px;
+  height: auto;
+  border-radius: 15px;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.2);
+  border: 5px solid #d62828;
+  transition: transform 0.3s ease;
+}
+
+.category-image:hover {
+  transform: scale(1.05);
+}
+
+#result img {
+  max-width: 100%;
+  margin-top: 15px;
+  border: 2px solid #d62828;
+  border-radius: 10px;
+}
+
+/* Add some padding and background to text */
+p {
+  font-size: 1.2rem;
+  margin-bottom: 20px;
+  font-weight: 600;
+  background-color: #ffedcc;
+  padding: 10px;
+  border-radius: 10px;
+  font-family: 'Cursive', sans-serif;
+}
+
+html, body {
+  overflow: auto; /* Ensure scrolling is enabled */
+  overflow-x: hidden; /* Optional: prevent horizontal scroll */
+}
